@@ -35,7 +35,7 @@ const Signup = () => {
         data.append("image",form.image);
         setLoading(true);
 
-        const res=await axios.post("http://localhost:4000/user/register",data,{
+        const res=await axios.post("https://blog-app-5-d8om.onrender.com/user/register",data,{
           headers:{
             "Content-Type":"multipart/form-data",
           }

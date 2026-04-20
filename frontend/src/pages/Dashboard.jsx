@@ -40,7 +40,7 @@ const Dashboard = () => {
 
           try {
   const res = await axios.post(
-    'http://localhost:4000/blog/create',
+    'https://blog-app-5-d8om.onrender.com/blog/create',
     data,
     {
       headers: {
@@ -68,7 +68,7 @@ const Dashboard = () => {
 useEffect(()=>{
   const allBlogs=async()=>{
     try{
-      const res=await axios.get('http://localhost:4000/blog/all',{
+      const res=await axios.get('https://blog-app-5-d8om.onrender.com/blog/all',{
         headers:{
             Authorization: `Bearer ${token}`,
         }
@@ -86,7 +86,7 @@ useEffect(()=>{
 
 const removeBlog=async(blogId)=>{
   try {
-    const res=await axios.delete(`http://localhost:4000/blog/delete/${blogId}`,{
+    const res=await axios.delete(`https://blog-app-5-d8om.onrender.com/blog/delete/${blogId}`,{
       headers:{
            Authorization: `Bearer ${token}`,
       }
@@ -177,7 +177,7 @@ const removeBlog=async(blogId)=>{
                       <td className="border px-4 py-2">{blog.category}</td>
                       <td className="border px-4 py-2">
                         <img
-                          src={`http://localhost:4000/images/${blog.image}`}
+                          src={`https://blog-app-5-d8om.onrender.com/images/${blog.image}`}
                           alt={blog.title}
                           className="w-16 h-16 object-cover mx-auto"
                         />

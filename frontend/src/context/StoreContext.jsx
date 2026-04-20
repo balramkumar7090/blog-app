@@ -19,7 +19,7 @@ export const  StoreContextProvider=({children})=>{
 
         const allBlogs=async()=>{
             try {
-                const res=await axios.get("http://localhost:4000/blog/all")
+                const res=await axios.get("https://blog-app-5-d8om.onrender.com/blog/all")
                 console.log("res",res)
                  setBlogData(res.data.blogs); 
             } catch (error) {
